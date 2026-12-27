@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16051f">
+<meta name="description" content="Download OZTL Tier Tagger — Official Zalith Tierlist player tier tags for Minecraft Java.">
+<title>OZTL Tier Tagger — Official Zalith Tierlist</title>
+<style>
+:root{color-scheme:dark;--bg:#0d0713;--panel:#191023;--panel2:#21132e;--purple:#bd35f2;--pink:#ef45e9;--yellow:#ffe500;--muted:#b8a9c3;--line:#392344}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#54106c 0,transparent 42%),var(--bg);color:#fff;font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 36px));margin:auto}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.4px}.brand img{width:38px;height:38px;object-fit:cover;border-radius:10px}.brand span{color:var(--yellow)}
+.navlinks{display:flex;gap:22px;color:#d5c6df;font-size:14px}.navlinks a:hover{color:var(--yellow)}
+.hero{padding:64px 0 42px;display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #793b91;background:#32123f;color:#f2c5ff;padding:6px 11px;border-radius:99px;font-size:12px;font-weight:750;letter-spacing:.8px;text-transform:uppercase}
+.dot{width:7px;height:7px;border-radius:50%;background:#7dff69;box-shadow:0 0 10px #7dff69}
+h1{font-size:clamp(42px,6vw,68px);line-height:1.02;letter-spacing:-2.5px;margin:20px 0 14px;font-weight:950}
+h1 .oztl{color:var(--yellow);text-shadow:0 4px 0 #8d4c00}h1 .tier{color:#d65cff}
+.lead{font-size:17px;color:#c9bbd2;max-width:570px;margin:0 0 25px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:12px;font-weight:850;transition:.18s;border:1px solid transparent}.btn:hover{transform:translateY(-2px)}.primary{background:var(--yellow);color:#1a1020;box-shadow:0 5px 0 #9d6800}.secondary{border-color:#684078;background:#24152e;color:#fff}
+.hero-art{position:relative}.hero-art:before{content:"";position:absolute;inset:12% 4%;background:#b900ff;filter:blur(65px);opacity:.25}.hero-art img{position:relative;display:block;width:min(100%,370px);aspect-ratio:1;object-fit:cover;margin:auto;border-radius:25px;border:1px solid #ffffff24;box-shadow:0 20px 70px #0009}
+.meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.chip{font-size:12px;color:#d9c9e2;background:#21152b;border:1px solid #3b2a47;padding:6px 10px;border-radius:8px}
+.section{padding:32px 0 58px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:17px}h2{font-size:23px;margin:0;letter-spacing:-.5px}.sub{color:var(--muted);font-size:13px;margin:4px 0 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:21px}.card h3{font-size:16px;margin:0 0 12px}.details{display:grid;grid-template-columns:1fr 1fr;gap:14px}.detail small{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.8px}.detail strong{display:block;margin-top:3px;font-size:14px}
+.feature{display:flex;gap:13px;align-items:flex-start}.feature-icon{width:36px;height:36px;display:grid;place-items:center;border-radius:10px;background:#4a1b5e;color:#f5baff;font-weight:900;flex:none}.feature p{margin:3px 0 0;color:#c7b9d0;font-size:13px}
+.install{counter-reset:step;display:grid;gap:12px}.step{display:flex;gap:13px;align-items:flex-start;color:#d6c8de}.step:before{counter-increment:step;content:counter(step);width:27px;height:27px;display:grid;place-items:center;border-radius:8px;background:#4c1d60;color:#fff;font-weight:850;flex:none}.step strong{color:#fff}
+footer{border-top:1px solid #ffffff12;padding:22px 0 32px;color:#9e8eaa;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:43px;gap:28px}.hero-art{grid-row:1}.hero-art img{width:min(70%,270px)}.grid{grid-template-columns:1fr}.navlinks{gap:12px}.navlinks a:nth-child(2){display:none}h1{letter-spacing:-1.8px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="brand" href="#"><img src="oztl-logo.png" alt="OZTL logo"><div>OFFICIAL <span>ZALITH TIERLIST</span></div></a>
+  <div class="navlinks"><a href="#features">Features</a><a href="#install">Installation</a><a href="https://discord.gg/wQh4cu5AUu" target="_blank" rel="noopener">Discord ↗</a></div>
+</nav>
+<main>
+<section class="hero">
+  <div>
+    <div class="eyebrow"><i class="dot"></i> Official Zalith Tierlist project</div>
+    <h1><span class="oztl">OZTL</span><br>Tier <span class="tier">Tagger</span></h1>
+    <p class="lead">Bring tierlist ranks into your Minecraft experience. OZTL Tier Tagger displays Official Zalith Tierlist tiers next to player names.</p>
+    <div class="actions">
+      <a class="btn primary" href="oztl-tier-tagger-1.0.0-mc1.21-1.21.11.jar" download>↓ Download mod <span>·</span> v1.0.0</a>
+      <a class="btn secondary" href="https://discord.gg/wQh4cu5AUu" target="_blank" rel="noopener">Join our Discord ↗</a>
+    </div>
+    <div class="meta"><span class="chip">Minecraft 1.21–1.21.11</span><span class="chip">Fabric</span><span class="chip">Client-side</span><span class="chip">Java 21+</span></div>
+  </div>
+  <div class="hero-art"><img src="oztl-logo.png" alt="Official Zalith Tierlist logo"></div>
+</section>
+<section class="section" id="features">
+  <div class="section-head"><div><h2>About this mod</h2><p class="sub">A lightweight tier display for the OZTL community.</p></div></div>
+  <div class="grid">
+    <div class="card">
+      <div class="feature"><div class="feature-icon">✦</div><div><h3>Player tier tags</h3><p>Shows Official Zalith Tierlist tiers next to player names, making ranks easier to recognize in-game.</p></div></div>
+    </div>
+    <div class="card">
+      <div class="feature"><div class="feature-icon">⌘</div><div><h3>Made for Fabric</h3><p>Client-side Fabric mod with a Mod Menu entrypoint included in the mod metadata.</p></div></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="install">
+  <div class="section-head"><div><h2>Installation</h2><p class="sub">Get started in a few steps.</p></div></div>
+  <div class="grid">
+    <div class="card"><h3>How to install</h3><div class="install">
+      <div class="step"><div><strong>Install Fabric Loader</strong><br>Use a compatible Fabric installation for your Minecraft version.</div></div>
+      <div class="step"><div><strong>Install the requirements</strong><br>Fabric API, Fabric Loader 0.16.0 or newer, and Java 21 or newer.</div></div>
+      <div class="step"><div><strong>Add OZTL Tier Tagger</strong><br>Put the downloaded JAR in your Minecraft <code>mods</code> folder.</div></div>
+      <div class="step"><div><strong>Launch the game</strong><br>Start the Fabric profile and enjoy the mod.</div></div>
+    </div></div>
+    <div class="card"><h3>Version information</h3><div class="details">
+      <div class="detail"><small>Mod version</small><strong>1.0.0</strong></div>
+      <div class="detail"><small>Mod ID</small><strong>oztl</strong></div>
+      <div class="detail"><small>Game versions</small><strong>1.21–1.21.11*</strong></div>
+      <div class="detail"><small>Mod loader</small><strong>Fabric</strong></div>
+      <div class="detail"><small>Environment</small><strong>Client-side</strong></div>
+      <div class="detail"><small>Author in JAR</small><strong>atib7</strong></div>
+    </div><p class="sub" style="margin-top:17px">*Compatibility range shown from the uploaded JAR metadata. Check the release notes if you experience issues on a specific version.</p></div>
+  </div>
+</section>
+</main>
+<footer><span>© Official Zalith Tierlist · OZTL Tier Tagger</span><span>Community project · Minecraft is a trademark of Mojang Studios.</span></footer>
+</div>
+</body>
+</html>
